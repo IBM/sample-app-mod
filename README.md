@@ -106,3 +106,6 @@ docker run --rm -d -p 9080:9080 modresorts:latest
 
 ## Migration Bundle
 The `migration_bundle` directory contains a migration bundle for ModResorts created by [IBM Transformation Advisor](https://www.ibm.com/products/cloud-pak-for-applications/transformation-advisor). It contains an analysis of the application and artifacts that accelerate modernization to Liberty and cloud migration.
+
+The migration plan on the `main-v2` branch (`migration-bundle/modresorts.ear_migrationPlan.zip`) is for the Version 2 code on that branch. Migration plans on other branches are for the code on those branches.
+
